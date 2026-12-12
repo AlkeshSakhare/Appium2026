@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true"
+          name="C:/Users/Alkesh/IdeaProjects/Appium2026/src/test/java/com/appiumdemo/test/LaunchCalculator.java">
+        <classes>
+            <class name="com.appiumdemo.test.LaunchCalculator">
+                <!--                <methods>-->
+                <!--                    <include name="launchCalculator"/>-->
+                <!--                    <include name="add2Nos"/>-->
+                <!--                    <include name="sub2Nos"/>-->
+                <!--                    <include name="mul2Nos"/>-->
+                <!--                    <include name="div2Nos"/>-->
+                <!--                </methods>-->
+            </class>
+        </classes>
+    </test>
+</suite>
