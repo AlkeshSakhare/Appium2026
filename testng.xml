@@ -4,7 +4,7 @@
     <test verbose="2" preserve-order="true"
           name="C:/Users/Alkesh/IdeaProjects/Appium2026/src/test/java/com/appiumdemo/test/LaunchCalculator.java">
         <classes>
-            <class name="com.appiumdemo.test.LaunchCalculator">
+            <class name="com.appiumdemo.test.CalculatorOperationsTest">
                 <!--                <methods>-->
                 <!--                    <include name="launchCalculator"/>-->
                 <!--                    <include name="add2Nos"/>-->
